@@ -1,0 +1,8 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+cookies.txt
+main/build/
+main/dist/
+main/downloads/
